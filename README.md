@@ -64,7 +64,7 @@ Kami memakai data sejak 2016 karena periode itu adalah fase "dewasa" platform hi
 
 ## 4. Metode yang Dipakai (Dijelaskan Singkat)
 
-Alur analisis ada di notebook `UAS_Probstat_Stackoverflow_8.ipynb` dan berjalan berurutan:
+Alur analisis ada di notebook `UAS_Probstat_Stackoverflow_11.ipynb` dan berjalan berurutan:
 
 | Langkah | Apa yang dilakukan | Kenapa perlu |
 |---|---|---|
@@ -293,8 +293,8 @@ Seluruh parameter analisis (periode pemodelan, jumlah bulan uji, rentang orde, d
 
 ## 9. Kontribusi Anggota
 
-- **Said Faruq Bahasuan (26051214108):** pengumpulan dan pemeriksaan kualitas data, pengembangan notebook Python, pemodelan SARIMA, validasi *rolling-origin*, dan analisis diagnostik residual.
-- **Arivina Chrisdila Santoso (26051214243):** kajian pustaka dan penelitian terdahulu, penyusunan landasan teori, interpretasi hasil dalam konteks sistem informasi, serta penulisan dan penyuntingan naskah akhir.
+- **Said Faruq Bahasuan (26051214108):** Pengumpulan data, pemrograman, dan analisis.
+- **Arivina Chrisdila Santoso (26051214243):** Penyusun dan penulis artikel, kajian pustaka, serta audit dan revisi pemrograman.
 
 ## 10. Referensi Utama
 
